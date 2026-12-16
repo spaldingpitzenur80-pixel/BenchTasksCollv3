@@ -1,0 +1,4 @@
+{
+    "needed_mcp_servers": ["web_search"],
+    "needed_local_tools": ["claim_done"]
+}
